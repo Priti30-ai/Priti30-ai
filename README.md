@@ -1,49 +1,90 @@
-**👋Hi, I'm Priti Ahire**
--------------------------------------------------------------------------------------------------
-**🌟 About Me**
--------------------------------------------------------------------------------------------------
+**👋 Hi, I'm Priti Ahire**
 
-👩🏻‍💻 Full-Stack Developer | Computer Engineering Undergraduate
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-🎓 Dr. D. Y. Patil Institute of Technology, Pune
+## 🌟 About Me
 
-💡 Experience in frontend, backend, databases, and Android development
+👩🏻‍💻 Full-Stack Developer | AI/ML Enthusiast
 
-🤖 Passionate about Data Science and AI/ML with a focus on real-world applications
+🎓 B.E. in Information Technology (Direct Second Year)
+Dr. D. Y. Patil Institute of Technology, Pimpri, Pune
 
--------------------------------------------------------------------------------------------------
-**🎓Education**
--------------------------------------------------------------------------------------------------
-**🎓 B.E. in Computer Engineering**
-Dr. D. Y. Patil College of Information & Technology, Pimpri, Pune
-2025 – Present (Currently in 2nd Year)
+💡 I build real-world applications combining **full-stack development and machine learning**.
+From developing scalable web apps to training ML models, I enjoy solving practical problems using technology.
 
+🤖 Strong interest in **Data Science, AI/ML, and intelligent systems** with hands-on project experience.
 
-**🎓 Diploma in Computer Science**
+---
+
+## 🎓 Education
+
+🎓 **B.E. in Information Technology**
+Dr. D. Y. Patil Institute of Technology, Pimpri, Pune
+2025 – Present
+
+🎓 **Diploma in Computer Technology**
 Government Polytechnic, Nashik
-92.5% • 2025
+**92.5% | 2025**
 
--------------------------------------------------------------------------------------------------
-**🚀 Projects**
--------------------------------------------------------------------------------------------------
-**📌 Nagarsathi - Civic Issue Reporting System** — Mobile & Web app for reporting civic issues with photo proof, priority tagging & real-time status tracking
-Tech: React · React Native · Supabase
+---
 
+## 🚀 Projects
 
-**📌 AI-Generated Image Detector** — CNN-based system to classify real vs AI-generated images with a Flask web interface
-Tech: Python · TensorFlow · Flask
+### 📌 Fake Profile Detection System
 
+🔹 Built a machine learning model (Random Forest) to detect fake social media profiles with **~94% accuracy**
+🔹 Developed full-stack system with **React + Node.js + Python ML integration**
+🔹 Supports **username-based and manual prediction modes**
 
-**📌 AgroShop** — Agricultural e-commerce platform with user/admin panels, weather info, market prices & order management
-Tech: PHP · MySQL · JavaScript · Tailwind CSS
+**Tech:** Python · Scikit-learn · React · Node.js · MySQL
 
--------------------------------------------------------------------------------------------------
-**💻I code with**   
--------------------------------------------------------------------------------------------------
-C++ • Java • PHP • React • React Native • MySQL • Supabase • MongoDB
+---
 
--------------------------------------------------------------------------------------------------
-Let’s Connect
--------------------------------------------------------------------------------------------------
+### 📌 NagarSathi – Civic Issue Reporting System
+
+🔹 Mobile & web application for reporting civic issues with **image & location upload**
+🔹 Real-time issue tracking and admin dashboard for resolution
+🔹 Focused on improving communication between citizens and authorities
+
+**Tech:** React Native · React.js · Supabase
+
+---
+
+### 📌 AI-Generated Image Detector
+
+🔹 Designed CNN model to classify **real vs AI-generated images**
+🔹 Applied data preprocessing, augmentation & model optimization
+🔹 Built a **Flask-based web interface** for real-time image analysis
+
+**Tech:** Python · TensorFlow · Flask
+
+---
+
+### 📌 AgroShop – Agriculture E-Commerce Platform
+
+🔹 Full-stack e-commerce platform for agricultural products
+🔹 Features: product catalog, cart system, admin panel, weather & subsidy info
+🔹 Integrated order management and notification system
+
+**Tech:** PHP · MySQL · JavaScript · Tailwind CSS
+
+---
+
+## 💻 Technical Skills
+
+**Languages:** C++ · Java · Python · PHP · JavaScript
+
+**Frontend:** React.js · Tailwind CSS
+
+**Backend:** Node.js · Flask
+
+**Database:** MySQL · MongoDB · Supabase
+
+**AI/ML:** Machine Learning · TensorFlow · Scikit-learn
+
+---
+
+## 🌐 Let’s Connect
+
 🔗 LinkedIn: ahire-priti
 📍 Pune, Maharashtra
