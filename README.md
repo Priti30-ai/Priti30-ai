@@ -1,90 +1,133 @@
-**👋 Hi, I'm Priti Ahire**
+# 👋 Hi, I'm Priti Ahire!
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+### 💻 Full-Stack Developer | AI/ML Enthusiast | Third-Year B.E. IT Student
 
-## 🌟 About Me
+I'm an Information Technology engineering student passionate about building practical software solutions through **Full-Stack Development, Artificial Intelligence, and Machine Learning**.
 
-👩🏻‍💻 Full-Stack Developer | AI/ML Enthusiast
-
-🎓 B.E. in Information Technology (Direct Second Year)
-Dr. D. Y. Patil Institute of Technology, Pimpri, Pune
-
-💡 I build real-world applications combining **full-stack development and machine learning**.
-From developing scalable web apps to training ML models, I enjoy solving practical problems using technology.
-
-🤖 Strong interest in **Data Science, AI/ML, and intelligent systems** with hands-on project experience.
+I enjoy transforming ideas into real-world applications, exploring emerging technologies, and continuously improving my problem-solving and development skills.
 
 ---
 
 ## 🎓 Education
 
-🎓 **B.E. in Information Technology**
+**Bachelor of Engineering – Information Technology**
 Dr. D. Y. Patil Institute of Technology, Pimpri, Pune
-2025 – Present
+2026 – Present | Third Year
+**Second-Year CGPA: 9.35**
 
-🎓 **Diploma in Computer Technology**
+**Diploma – Computer Technology**
 Government Polytechnic, Nashik
-**92.5% | 2025**
+2022 – 2025 | **92.5%**
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-### 📌 Fake Profile Detection System
+### 1. StudyVault – Cloud-Based Document Management System
 
-🔹 Built a machine learning model (Random Forest) to detect fake social media profiles with **~94% accuracy**
-🔹 Developed full-stack system with **React + Node.js + Python ML integration**
-🔹 Supports **username-based and manual prediction modes**
+- Developed a secure cloud-based document management application.
+- Implemented authentication, document uploads, and secure downloads.
+- Integrated AWS S3 for cloud storage and EC2 for deployment.
+- Implemented JWT authentication and API security.
 
-**Tech:** Python · Scikit-learn · React · Node.js · MySQL
+**Tech Stack:** MERN Stack, AWS S3, EC2, Docker, MongoDB
 
----
+### 2. AI-Generated Image Detection
 
-### 📌 NagarSathi – Civic Issue Reporting System
+- Developed a CNN-based model to classify real and AI-generated images.
+- Applied image preprocessing, data augmentation, and model evaluation.
+- Achieved approximately **95% classification accuracy**.
+- Worked with the CIFAKE dataset.
 
-🔹 Mobile & web application for reporting civic issues with **image & location upload**
-🔹 Real-time issue tracking and admin dashboard for resolution
-🔹 Focused on improving communication between citizens and authorities
+**Tech Stack:** Python, TensorFlow, Keras, CNN, Machine Learning
 
-**Tech:** React Native · React.js · Supabase
+### 3. PreFlight – AI-Powered Project
 
----
+- Worked on an AI/ML-based project focused on intelligent prediction and evaluation.
+- Explored model performance, feature processing, and evaluation techniques.
 
-### 📌 AI-Generated Image Detector
+**Tech Stack:** Python, Machine Learning, AI
 
-🔹 Designed CNN model to classify **real vs AI-generated images**
-🔹 Applied data preprocessing, augmentation & model optimization
-🔹 Built a **Flask-based web interface** for real-time image analysis
+### 4. Developer Career Intelligence
 
-**Tech:** Python · TensorFlow · Flask
+- Developed a platform focused on developer skill analysis and career guidance.
+- Includes skill-gap analysis, job matching, recommendations, and learning roadmaps.
 
----
-
-### 📌 AgroShop – Agriculture E-Commerce Platform
-
-🔹 Full-stack e-commerce platform for agricultural products
-🔹 Features: product catalog, cart system, admin panel, weather & subsidy info
-🔹 Integrated order management and notification system
-
-**Tech:** PHP · MySQL · JavaScript · Tailwind CSS
+**Tech Stack:** MERN Stack, JavaScript, AI/ML
 
 ---
 
 ## 💻 Technical Skills
 
-**Languages:** C++ · Java · Python · PHP · JavaScript
+**Programming Languages**
 
-**Frontend:** React.js · Tailwind CSS
+- C++
+- Java
+- Python
+- JavaScript
+- PHP
 
-**Backend:** Node.js · Flask
+**Frontend Development**
 
-**Database:** MySQL · MongoDB · Supabase
+- HTML5, CSS3
+- React.js
+- Tailwind CSS
+- Bootstrap
 
-**AI/ML:** Machine Learning · TensorFlow · Scikit-learn
+**Backend Development**
+
+- Node.js
+- Express.js
+- Flask
+
+**Databases**
+
+- MongoDB
+- MySQL
+- Supabase
+
+**AI & Machine Learning**
+
+- Machine Learning
+- Deep Learning
+- TensorFlow
+- Scikit-learn
+- Natural Language Processing
+
+**Cloud & Tools**
+
+- AWS (EC2, S3)
+- Docker
+- Git & GitHub
+- VS Code
 
 ---
 
-## 🌐 Let’s Connect
+## 📊 GitHub Statistics
 
-🔗 LinkedIn: ahire-priti
-📍 Pune, Maharashtra
+
+
+
+
+---
+
+## 🌱 Currently Learning
+
+- Data Structures and Algorithms using C++
+- Advanced Full-Stack Development
+- Deep Learning and Generative AI
+- Cloud Computing and Deployment
+- Problem Solving and Software Development
+
+---
+
+## 🤝 Let's Connect!
+
+- **GitHub:** [@Priti30-ai](https://github.com/Priti30-ai)
+- **LinkedIn:** [ahire-priti](https://www.linkedin.com/in/ahire-priti/)
+
+📍 Pune, Maharashtra, India
+
+---
+
+*"Building, learning, and growing — one project at a time."* 🚀
